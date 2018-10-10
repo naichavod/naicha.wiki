@@ -2,4 +2,4 @@
 
 ***
 ## https域名
-##  103naicha.xyz/
+##  103naicha.xyz
